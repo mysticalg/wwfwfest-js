@@ -15,3 +15,5 @@ The optional `--reference-wasm path/to/reference.mjs` argument builds a separate
 The audio regression tests initialize and exercise the production library with `globalThis.WebAssembly` unavailable. The gameplay state, music interpreter, sample decoder and event routing are separate editable JavaScript modules.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
