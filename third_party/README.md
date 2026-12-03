@@ -13,3 +13,5 @@ python tools/build_fm.py --emcc path/to/emscripten/emcc.py
 The optional `--reference-wasm path/to/reference.mjs` argument builds a separate reference backend for output comparisons. Those QA binaries belong outside the served project directory. The production build emits JavaScript.
 
 The audio regression tests initialize and exercise the production library with `globalThis.WebAssembly` unavailable. The gameplay state, music interpreter, sample decoder and event routing are separate editable JavaScript modules.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
