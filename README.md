@@ -88,3 +88,5 @@ This inspection tool preserves pose JSON. `tools/extract_sprite_recipes.py` extr
 ## Rights
 
 Original game artwork, character names, branding and game data retain their original ownership. This repository does not grant third-party rights to those materials. The requester confirmed permission to reproduce them in this session. Hardware research references retain their upstream ownership and licensing.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
